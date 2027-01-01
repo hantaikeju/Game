@@ -19,7 +19,7 @@
 | --- | --- |
 | 本游戏的开发边界 | [Agent 指南](../AGENTS.md) |
 | 框架版本 | 根目录 `DDove.lock` 为唯一锁定值。位于 `Projects/` 下时，框架 Wiki 相对游戏根目录是 `../../Docs/framework_wiki/index.md` |
-| 如何自动生成窗口控件绑定和清理动画 | 锁定版本的 `../../Docs/framework_wiki/UI动画.md` |
+| 如何按 % 标记生成窗口控件绑定和清理动画 | 锁定版本的 `../../Docs/framework_wiki/UI动画.md` |
 | 如何自动管理纹理与场景资源 | 锁定版本的 `../../Docs/framework_wiki/资源管理.md`，模板尚未创建客户端工程 |
 | 如何准备和生成配置 | 锁定版本的 `../../Docs/framework_wiki/Luban配置.md`，模板尚未创建源表和客户端工程 |
 | 代码与文档应该放哪 | [目录与开发流程](目录与开发流程.md) |
