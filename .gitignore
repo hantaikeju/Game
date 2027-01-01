@@ -1,0 +1,13 @@
+.local/
+.obsidian/
+__pycache__/
+*.pyc
+Output/
+**/.godot/
+
+# 编译输出和本地 IDE 配置
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
