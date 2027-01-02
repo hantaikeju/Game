@@ -22,13 +22,14 @@
 | 如何按 % 标记生成窗口控件绑定和清理动画 | 锁定版本的 `../../Docs/framework_wiki/UI动画.md` |
 | 如何自动管理纹理与场景资源 | 锁定版本的 `../../Docs/framework_wiki/资源管理.md`，模板尚未创建客户端工程 |
 | 如何用 `Launchers/DDoveHub.exe` 启动 Godot、选择开发和发布环境 | 锁定版本的 `../../Docs/framework_wiki/引擎工具.md` |
+| 如何用 `Launchers/BuildCenter.exe` 按平台和渠道出包 | 锁定版本的 `../../Docs/framework_wiki/打包中心.md`，创建客户端后再维护 `Build/package.json` 和可选的 `Build/Channels/` |
 | 如何用 `Launchers/LubanEditor.exe` 编辑和导出配置 | 锁定版本的 `../../Docs/framework_wiki/Luban配置.md`，模板尚未创建源表和客户端工程 |
 | 代码与文档应该放哪 | [目录与开发流程](目录与开发流程.md) |
 | 如何登记一个已明确的玩法 | [模块模板](模块模板.md) |
 
 ## 首次接入与发布验证
 
-DDove `49b530f` 已在 Windows x64 上通过开发中心、Luban 编辑器和框架样例验证。模板只检查目录、文档和框架锁，创建游戏工程后再验证实际客户端。
+DDove `b0c8281` 已在 Windows x64 上通过框架打包样例、WebGL 和渠道隔离验证。模板只检查目录、文档和框架锁，创建游戏工程后再验证实际客户端。
 
 - [ ] 确认 Godot .NET 编辑器、LeanCLR 发布环境与目标平台，记录实际启动命令。
 - [ ] 同一条测试输入分别走本地队列和真实服务端，比较返回值、错误和最终状态。
