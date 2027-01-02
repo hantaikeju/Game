@@ -1,10 +1,10 @@
-# Game · DDove 游戏项目模板
+# DDoveGame · DDove 游戏项目模板
 
-**Fork 后直接在这个仓库里开发。** 这里就是游戏根目录，包含客户端、业务逻辑、服务端、测试和独立的 [游戏 Wiki](Wiki/index.md)。项目名可以自己定，本地目录可以一直叫 `Game`。
+**使用此模板创建自己的仓库后，直接在副本中开发。** 这里就是游戏根目录，包含客户端、业务逻辑、服务端、测试和独立的 [游戏 Wiki](Wiki/index.md)。模板默认目录为 `Projects/DDoveGame/`，实际游戏可用 `Projects/<游戏名>/`。
 
 ## 第一次使用
 
-1. 准备 DDove 框架仓库，把自己的 Game 副本克隆到框架下的 `Projects/Game/`。已有完整工作区时直接打开该目录，无需再复制一层。
+1. 准备 DDove 框架仓库，把自己的游戏仓库克隆到框架下的 `Projects/DDoveGame/`。已有完整工作区时直接打开该目录，无需再复制一层。
 2. 在 Windows x64 上双击框架的 `Launchers/Setup.exe`。环境就绪后，在游戏根目录的 PowerShell 运行 `../../Environment/Activate.ps1`，再运行 `python ../../Tools/workspace.py check .`。版本不符时，按 `DDove.lock` 中的提交号取回对应框架版本，保留原锁。
 3. 把本页标题换成游戏名，在 [游戏 Wiki](Wiki/index.md) 填写项目信息。按照 [开发流程](Wiki/目录与开发流程.md) 增加第一个功能，代码、配置和文档一起提交到自己的仓库。
 
